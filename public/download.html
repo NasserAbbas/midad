@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1E3A5F" />
+    <title>تحميل مداد · Download Midad</title>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Inter:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #faf8f3;
+        --card: #ffffff;
+        --subtle: #f2eee4;
+        --border: #e6dfd0;
+        --text: #182330;
+        --muted: #5f6b7a;
+        --primary: #1e3a5f;
+        --accent: #c58b2a;
+        --android: #1f7a53;
+        --shadow: 0 12px 36px rgba(24, 35, 48, 0.08);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f141b;
+          --card: #171f2a;
+          --subtle: #1e2835;
+          --border: #273344;
+          --text: #eef0f3;
+          --muted: #9aa7b8;
+          --primary: #6ea8dc;
+          --accent: #e4b154;
+          --android: #2e9a6c;
+          --shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: 'Cairo', 'Inter', system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        padding: 32px 16px 48px;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      .hero {
+        text-align: center;
+        padding: 28px 20px 32px;
+        border-radius: 26px;
+        background: linear-gradient(135deg, #1d385b 0%, #12243b 100%);
+        color: #f8f5ee;
+        box-shadow: var(--shadow);
+        margin-bottom: 22px;
+      }
+      .hero img {
+        width: 82px;
+        height: 82px;
+        border-radius: 22px;
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+      }
+      .hero h1 {
+        margin: 14px 0 6px;
+        font-size: 1.9rem;
+        font-weight: 800;
+      }
+      .hero p {
+        margin: 0 auto;
+        max-width: 480px;
+        font-size: 0.96rem;
+        color: rgba(248, 245, 238, 0.84);
+        line-height: 1.7;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: var(--shadow);
+      }
+      .card-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      .card h2 {
+        margin: 0;
+        font-size: 1.15rem;
+        font-weight: 800;
+      }
+      .tag {
+        padding: 4px 10px;
+        border-radius: 99px;
+        font-size: 0.74rem;
+        font-weight: 700;
+        background: rgba(197, 139, 42, 0.16);
+        color: var(--accent);
+        white-space: nowrap;
+      }
+      .card p {
+        margin: 0 0 14px;
+        font-size: 0.88rem;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+        padding: 13px 18px;
+        border-radius: 14px;
+        font-size: 0.96rem;
+        font-weight: 800;
+        text-decoration: none;
+        transition: transform 0.14s, filter 0.14s;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn:hover { filter: brightness(0.95); }
+      .btn-android {
+        background: var(--android);
+        color: #fff;
+      }
+      .btn-primary {
+        background: #1e3a5f;
+        color: #fff;
+      }
+      .btn-gold {
+        background: #e2b25a;
+        color: #15253a;
+      }
+      .steps {
+        margin: 12px 0 0;
+        padding: 11px 14px;
+        border-radius: 12px;
+        background: var(--subtle);
+        font-size: 0.82rem;
+        color: var(--muted);
+        line-height: 1.75;
+      }
+      .footer {
+        text-align: center;
+        margin-top: 24px;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .footer a {
+        color: var(--primary);
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .lang-switch {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 14px;
+      }
+      .lang-btn {
+        background: var(--card);
+        border: 1px solid var(--border);
+        color: var(--primary);
+        border-radius: 99px;
+        padding: 6px 14px;
+        font: inherit;
+        font-size: 0.82rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="lang-switch">
+        <button class="lang-btn" id="langBtn" type="button">English</button>
+      </div>
+
+      <section class="hero">
+        <img src="./icon.svg" alt="Midad" />
+        <h1 id="title">مداد · Midad</h1>
+        <p id="subtitle">حافظتك الذكية لتعلم الكلمات الجديدة مع إشعارات مراجعة يومية، التكرار المتباعد، واختبارات تفاعلية — تعمل بدون إنترنت وبدون متجر تطبيقات.</p>
+      </section>
+
+      <div class="grid">
+        <!-- Android -->
+        <article class="card">
+          <div class="card-head">
+            <h2 id="androidTitle">أندرويد (Android)</h2>
+            <span class="tag" id="androidTag">موصى به · APK مباشر</span>
+          </div>
+          <p id="androidDesc">ملف تثبيت مباشر بحجم 4 MB مع إشعارات محلية أصلية تعمل حتى لو كان التطبيق مغلقاً والهاتف مقفلاً.</p>
+          <a
+            class="btn btn-android"
+            href="https://github.com/NasserAbbas/midad/releases/download/v1.0.0/Midad-v1.0.0.apk"
+          >
+            <span id="androidBtn">⬇ تحميل Midad-v1.0.0.apk مباشرة</span>
+          </a>
+          <div class="steps" id="androidSteps">
+            بعد التحميل: افتح الملف ← اضغط «تثبيت» (اسمح بالتثبيت من هذا المصدر مرة واحدة) ← فعّل الإشعارات من الإعدادات.
+          </div>
+        </article>
+
+        <!-- iPhone / iPad -->
+        <article class="card">
+          <div class="card-head">
+            <h2 id="iosTitle">آيفون وآيباد (iPhone / iPad)</h2>
+            <span class="tag" id="iosTag">تثبيت عبر Safari</span>
+          </div>
+          <p id="iosDesc">يعمل كتطبيق مستقل تماماً على الشاشة الرئيسية وبدون إنترنت.</p>
+          <a class="btn btn-gold" href="./index.html">
+            <span id="iosBtn">↗ فتح تطبيق مداد وتثبيته</span>
+          </a>
+          <div class="steps" id="iosSteps">
+            1. افتح الرابط في متصفح <strong>Safari</strong>.<br />
+            2. اضغط زر المشاركة (<strong>↑</strong>) بالأسفل.<br />
+            3. اختر <strong>إضافة إلى الشاشة الرئيسية (Add to Home Screen)</strong>.
+          </div>
+        </article>
+
+        <!-- Desktop -->
+        <article class="card">
+          <div class="card-head">
+            <h2 id="pcTitle">الكمبيوتر (Windows / Mac)</h2>
+            <span class="tag" id="pcTag">Chrome / Edge</span>
+          </div>
+          <p id="pcDesc">ثبّته كبرنامج مستقل على سطح المكتب مع دعم الاختصارات والأوفلاين.</p>
+          <a class="btn btn-primary" href="./index.html">
+            <span id="pcBtn">↗ فتح تطبيق مداد للكمبيوتر</span>
+          </a>
+          <div class="steps" id="pcSteps">
+            افتح التطبيق في <strong>Chrome</strong> أو <strong>Edge</strong> ثم اضغط أيقونة <strong>التثبيت</strong> في شريط العنوان بالأعلى.
+          </div>
+        </article>
+      </div>
+
+      <footer class="footer">
+        <a href="https://github.com/NasserAbbas/midad/releases/tag/v1.0.0" id="releaseLink">صفحة الإصدارات (v1.0.0)</a>
+        ·
+        <a href="https://github.com/NasserAbbas/midad" id="repoLink">المصدر على GitHub</a>
+      </footer>
+    </div>
+
+    <script>
+      const copy = {
+        ar: {
+          dir: 'rtl',
+          btn: 'English',
+          title: 'مداد · Midad',
+          subtitle: 'حافظتك الذكية لتعلم الكلمات الجديدة مع إشعارات مراجعة يومية، التكرار المتباعد، واختبارات تفاعلية — تعمل بدون إنترنت وبدون متجر تطبيقات.',
+          androidTitle: 'أندرويد (Android)',
+          androidTag: 'موصى به · APK مباشر',
+          androidDesc: 'ملف تثبيت مباشر بحجم 4 MB مع إشعارات محلية أصلية تعمل حتى لو كان التطبيق مغلقاً والهاتف مقفلاً.',
+          androidBtn: '⬇ تحميل Midad-v1.0.0.apk مباشرة',
+          androidSteps: 'بعد التحميل: افتح الملف ← اضغط «تثبيت» (اسمح بالتثبيت من هذا المصدر مرة واحدة) ← فعّل الإشعارات من الإعدادات.',
+          iosTitle: 'آيفون وآيباد (iPhone / iPad)',
+          iosTag: 'تثبيت عبر Safari',
+          iosDesc: 'يعمل كتطبيق مستقل تماماً على الشاشة الرئيسية وبدون إنترنت.',
+          iosBtn: '↗ فتح تطبيق مداد وتثبيته',
+          iosSteps: '1. افتح الرابط في متصفح <strong>Safari</strong>.<br>2. اضغط زر المشاركة (<strong>↑</strong>) بالأسفل.<br>3. اختر <strong>إضافة إلى الشاشة الرئيسية (Add to Home Screen)</strong>.',
+          pcTitle: 'الكمبيوتر (Windows / Mac)',
+          pcTag: 'Chrome / Edge',
+          pcDesc: 'ثبّته كبرنامج مستقل على سطح المكتب مع دعم الاختصارات والأوفلاين.',
+          pcBtn: '↗ فتح تطبيق مداد للكمبيوتر',
+          pcSteps: 'افتح التطبيق في <strong>Chrome</strong> أو <strong>Edge</strong> ثم اضغط أيقونة <strong>التثبيت</strong> في شريط العنوان بالأعلى.',
+          releaseLink: 'صفحة الإصدارات (v1.0.0)',
+          repoLink: 'المصدر على GitHub',
+        },
+        en: {
+          dir: 'ltr',
+          btn: 'العربية',
+          title: 'Midad · مداد',
+          subtitle: 'Your smart vocabulary journal with daily reminders, spaced repetition, and interactive quizzes — offline-first and no app store needed.',
+          androidTitle: 'Android',
+          androidTag: 'Recommended · Direct APK',
+          androidDesc: 'Direct 4 MB installer with native local notifications that fire even when the app is closed or your screen is locked.',
+          androidBtn: '⬇ Download Midad-v1.0.0.apk',
+          androidSteps: 'After downloading: open the file → tap Install (allow installing from this source once) → enable notifications in Settings.',
+          iosTitle: 'iPhone & iPad',
+          iosTag: 'Install via Safari',
+          iosDesc: 'Runs as a standalone app on your Home Screen and works offline.',
+          iosBtn: '↗ Open & Install Midad',
+          iosSteps: '1. Open this link in <strong>Safari</strong>.<br>2. Tap the Share button (<strong>↑</strong>).<br>3. Choose <strong>Add to Home Screen</strong>.',
+          pcTitle: 'Desktop (Windows / Mac)',
+          pcTag: 'Chrome / Edge',
+          pcDesc: 'Install as a standalone desktop app with keyboard shortcuts and offline support.',
+          pcBtn: '↗ Open Midad on Desktop',
+          pcSteps: 'Open the app in <strong>Chrome</strong> or <strong>Edge</strong> and click the <strong>Install</strong> icon in the address bar.',
+          releaseLink: 'Releases (v1.0.0)',
+          repoLink: 'Source on GitHub',
+        },
+      };
+      let lang = 'ar';
+      const ids = [
+        'title','subtitle','androidTitle','androidTag','androidDesc','androidBtn','androidSteps',
+        'iosTitle','iosTag','iosDesc','iosBtn','iosSteps','pcTitle','pcTag','pcDesc','pcBtn','pcSteps',
+        'releaseLink','repoLink',
+      ];
+      document.getElementById('langBtn').addEventListener('click', () => {
+        lang = lang === 'ar' ? 'en' : 'ar';
+        const c = copy[lang];
+        document.documentElement.lang = lang;
+        document.documentElement.dir = c.dir;
+        document.getElementById('langBtn').textContent = c.btn;
+        ids.forEach((id) => {
+          document.getElementById(id).innerHTML = c[id];
+        });
+      });
+    </script>
+  </body>
+</html>

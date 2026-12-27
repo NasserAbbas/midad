@@ -121,6 +121,16 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             {t.settings.installAndroidTitle}
           </h4>
           <p>{t.settings.installAndroidSteps}</p>
+          <a
+            href="https://github.com/NasserAbbas/midad/releases/download/v1.0.0/Midad-v1.0.0.apk"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-primary btn-sm"
+            style={{ marginTop: 10, textDecoration: 'none' }}
+          >
+            <Download size={15} />
+            {uiLang === 'ar' ? 'تحميل ملف APK مباشرة (أندرويد)' : 'Download Android APK'}
+          </a>
         </div>
 
         <div className="install-step-card">
