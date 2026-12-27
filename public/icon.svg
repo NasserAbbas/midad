@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22426A"/>
+      <stop offset="100%" stop-color="#112238"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0CA78"/>
+      <stop offset="100%" stop-color="#BE8325"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Minimalist geometric open book base -->
+  <path d="M124 358 Q190 330 256 356 Q322 330 388 358 L388 386 Q322 358 256 384 Q190 358 124 386 Z" fill="rgba(240,202,120,0.32)"/>
+  <!-- Sharp modern angled calligraphy nib -->
+  <g transform="rotate(0 256 240)">
+    <path d="M256 90 L344 236 L300 326 L212 326 L168 236 Z" fill="url(#gold)"/>
+    <line x1="256" y1="92" x2="256" y2="216" stroke="#152B46" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="256" cy="226" r="19" fill="#152B46"/>
+    <!-- Nib base collar -->
+    <rect x="206" y="316" width="100" height="16" rx="8" fill="#152B46" opacity="0.28"/>
+  </g>
+  <!-- Spark star -->
+  <path d="M368 126 L375 148 L397 155 L375 162 L368 184 L361 162 L339 155 L361 148 Z" fill="#F5DDA0"/>
+</svg>
